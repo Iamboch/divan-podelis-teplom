@@ -1,0 +1,10 @@
+@font-face {
+	font-family: 'BookletSansMedium';
+	src: url('BookletSans-medium.eot');
+	src:
+	     url('BookletSans-medium.eot?#iefix') format('embedded-opentype'),
+	     url('BookletSans-medium.woff2') format('woff2'),
+	     url('BookletSans-medium.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+}
