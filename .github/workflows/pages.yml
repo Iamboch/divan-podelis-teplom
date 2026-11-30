@@ -26,7 +26,7 @@ jobs:
       - name: Prepare static website
         run: |
           mkdir -p public
-          cp index.html calm.jpg together.jpg care.jpg divan-logo.png logo.svg cover.svg calm.svg close.svg care.svg public/
+          cp index.html cover-art.png calm.jpg together.jpg care.jpg divan-logo.png logo.svg cover.svg calm.svg close.svg care.svg public/
           for weight in light regular medium; do
             mkdir -p public/BookletSans-$weight
             cp BookletSans-$weight/*.woff2 public/BookletSans-$weight/
